@@ -1,7 +1,6 @@
 import unittest
 import requests
 
-# Suppose your route calls app.services.user_service.get_user()
 class FlaskAppTestCase(unittest.TestCase):
     def test_empty_name(self):
         resp = requests.post(f"http://localhost:8080/api", json=[{"Name": "", "Age": 13}] )
