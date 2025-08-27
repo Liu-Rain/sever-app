@@ -1,0 +1,12 @@
+# Run at root file to build and start the server
+'''Bash
+docker run -it --rm -p 8080:8080 -v $(pwd):/app server-app
+'''
+
+# In another terminal, at the project root, run these to use test sever by unitest
+'''Bash
+python -m unittest test_app.FlaskAppTestCase.test_empty_name
+
+
+python -m unittest test_app.FlaskAppTestCase.test_999_age
+'''
